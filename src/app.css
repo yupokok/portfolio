@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Kavivanar&family=Pontano+Sans:wght@300..700&display=swap');
+
+:root {
+	--color-body: #D6D6D6;
+	--color-bold: #1a1a1a;
+	--color-pink: RGBA(255, 121, 228, 0.75);
+	--color-bg: #ffffff;
+--font-main: 'Standard', sans-serif;
+	--page-padding-x: clamp(1.5rem, 5vw, 4rem);
+	--page-padding-y: clamp(1.5rem, 4vh, 3rem);
+}
+
+@font-face {
+	font-family: 'Standard';
+	src: url('./fonts/standard-book.otf') format('otf');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Standard';
+	src: url('/fonts/standard-bold.otf') format('otf');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	font-size: 16px;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	font-family: var(--font-main);
+	background: var(--color-bg);
+	color: var(--color-body);
+	min-height: 100vh;
+	font-weight: 400;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+::selection {
+	background: var(--color-pink);
+	color: white;
+}
